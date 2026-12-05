@@ -26,7 +26,13 @@ j'ai utilisé la IA par la meiller conection en backend, faire une BBDD plus com
 au tour de toute le code, j'ai usé aussi la IA pour me explique le code por pas oblier
 
 ## Captures d'écran
-
+![Tableau de bord](index.png)
+![Tableau de bord](singup.png)
+![Tableau de bord](college.png)
+![Tableau de bord](FP.png)
+![Tableau de bord](université.png)
+![Tableau de bord](professeur.png)
+![Tableau de bord](etudiant.png)
 ## Statut
 En production sur centroge.com, phase de commercialisation.
 Code source privé, disponible sur demande.
