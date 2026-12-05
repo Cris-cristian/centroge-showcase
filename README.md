@@ -1,38 +1,55 @@
-# centroge-showcase
-Plateforme de gestion scolaire pour la Guinée équatoriale — présentation du projet (code source privé)
-
 # CentroGE
-CentroGE c'est une plataforme scolaire par la gestion educative du Guinea Equatoriel pensé à la garde de donees de les etudiant
+
+CentroGE est une plateforme de gestion scolaire pour la Guinée équatoriale,
+conçue pour conserver les données et l'historique scolaire des élèves
+pendant au moins 40 ans.
 
 ## Le problème
-Actualment à la guinee equatoriel exist la manipulacion de notes, les perdus di notes et la mauvais coordination entre les institutions
+
+En Guinée équatoriale, il existe aujourd'hui des manipulations de notes,
+des pertes de notes et une mauvaise coordination entre les établissements.
 
 ## La solution
-blocage de notes, mieux control du les intitutions et control meme du les etudiant
+
+- **Blocage des notes** : deux semaines après sa saisie, une note ne peut
+  plus être modifiée. Toute modification doit être validée par un supérieur.
+- **Meilleur contrôle des établissements** : un panneau pensé pour le
+  ministère permet de superviser chaque établissement et de repérer
+  les irrégularités.
+- **Suivi des élèves** : chaque élève garde un historique complet,
+  même s'il change d'établissement.
 
 ## Fonctionnalités principales
-rôles, inscriptions, notes, bulletins, paiements,
-messagerie, mode hors ligne...
+
+Rôles et permissions, inscriptions, notes, bulletins, paiements,
+messagerie, mode hors ligne.
 
 ## Stack technique
+
 PHP 8, MySQL, JavaScript/CSS vanilla, PWA hors ligne,
 AWS (EC2 + RDS), Web Push.
 
 ## Mon rôle et l'utilisation de l'IA
-fronted ( inspiré dans l'UI qui m'a doné la IA)
-login( selection par roles et redirections)
 
-j'ai utilisé la IA par la meiller conection en backend, faire une BBDD plus complet et decouvrir como se fait l'implementation de PWA et notifications push.
-au tour de toute le code, j'ai usé aussi la IA pour me explique le code por pas oblier
+- **Frontend** : je l'ai développé en m'inspirant d'une interface proposée par l'IA.
+- **Connexion** : sélection par rôle et redirections selon le profil.
+
+J'ai utilisé l'IA pour améliorer la connexion avec le backend, concevoir
+une base de données plus complète et découvrir comment implémenter une PWA
+et les notifications push. Je l'ai aussi utilisée pour m'expliquer
+le code, afin de bien le comprendre et de ne pas l'oublier.
 
 ## Captures d'écran
-![Tableau de bord](index.png)
-![Tableau de bord](singup.png)
-![Tableau de bord](college.png)
-![Tableau de bord](FP.png)
-![Tableau de bord](université.png)
-![Tableau de bord](professeur.png)
-![Tableau de bord](etudiant.png)
+
+![Page d'accueil](index.png)
+![Inscription](signup.png)
+![Espace collège](college.png)
+![Espace formation professionnelle](FP.png)
+![Espace université](universite.png)
+![Espace professeur](professeur.png)
+![Espace élève](etudiant.png)
+
 ## Statut
+
 En production sur centroge.com, phase de commercialisation.
 Code source privé, disponible sur demande.
